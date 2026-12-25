@@ -1,0 +1,10 @@
+[package]
+name = "memland"
+version = "0.1.0"
+edition = "2024"
+description = "S3-native general-purpose vector, full-text, and hybrid retrieval engine"
+license = "PolyForm-Noncommercial-1.0.0"
+repository = "https://github.com/Sanderhoff-alt/memland"
+readme = "README.md"
+
+[dependencies]
